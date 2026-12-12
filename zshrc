@@ -34,7 +34,7 @@ export EDITOR=vim
 # Default Less options
 export LESS="-r -S"
 
-export PATH=./node_modules/.bin:$PATH
+export PATH=/opt/homebrew/bin:./node_modules/.bin:$PATH
 
 export XDG_CONFIG_HOME=~/.config
 
