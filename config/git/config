@@ -30,3 +30,6 @@
   path = ~/.gitconfig.local
 [pager]
   branch = false
+[user]
+	name = Jesse Lentz
+	email = jesselentz@gmail.com
