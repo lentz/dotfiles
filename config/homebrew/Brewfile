@@ -12,3 +12,5 @@ brew "wget" # internet file retriever
 
 cask "ghostty" # Terminal emulator
 cask "docker-desktop" # containers
+cask "mongodb-compass" # MongoDB Client
+cask "spotify" # Music streaming service
