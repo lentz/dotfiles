@@ -13,6 +13,9 @@ ln -sf ~/.dotfiles/zshrc ~/.zshrc
 ln -sf ~/.dotfiles/aliases.sh ~/.aliases.sh
 ln -sf ~/.dotfiles/git-prompt.sh ~/.git-prompt.sh
 
+mkdir -p ~/.copilot
+ln -sf ~/.dotfiles/AGENTS.md ~/.copilot/copilot-instructions.md
+
 brew bundle --global
 
 echo "Setup FZF shell integration"
